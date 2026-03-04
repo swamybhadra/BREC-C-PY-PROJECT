@@ -1,0 +1,3 @@
+day1:
+04-03-2026
+observed how to work on the github.
